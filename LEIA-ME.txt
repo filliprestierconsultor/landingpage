@@ -1,0 +1,13 @@
+LANDING PAGE — FILLIP PRESTIER
+
+Arquivos:
+- index.html: ponto de entrada
+- app.js: estrutura, estilos e interações da página
+- assets/fillip-prestier.png: foto usada no hero
+
+Como abrir:
+1. Extraia o ZIP.
+2. Abra index.html no navegador.
+
+Antes de publicar:
+- No arquivo app.js, substitua 5500000000000 pelo número real do WhatsApp com DDI e DDD, somente números.
